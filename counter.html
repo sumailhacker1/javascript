@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>counter</title>
+        <style>
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.counter {
+    background: white;
+    width: 300px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px  blue;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    font-size: 30px;
+    color: green;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 22px;
+  
+    margin: 5px;
+}
+
+#increase {
+    background: green;
+}
+
+#decrease {
+    background: red;
+}
+
+
+
+
+        </style>
+        
+        <body>
+            <div class="counter">
+             <h1>Counter App</h1>
+
+        <h2 id="number">0</h2>
+
+        <button id="increase">increase</button>
+
+        <button id="decrease">decrease</button>
+            </div>
+        <script>
+            
+let count = 0;
+
+let increase = document.getElementById("increase");
+
+let decrease = document.getElementById("decrease");
+
+increase.addEventListener("click", function() {
+
+    if (count <10) {
+        count++;
+        number.textContent = count;
+    }
+
+});
+
+decrease.addEventListener("click", function() {
+
+    if (count > 0) {
+        count--;
+        number.textContent = count;
+    }
+
+});
+
+</Script>
+</body>
+    </head>
+    </html>
+
+
