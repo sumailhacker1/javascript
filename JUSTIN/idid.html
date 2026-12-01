@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>id Checker</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>GETTING ID CHECKER</h2>
+
+    <label>Enter the years:</label>
+    <input type="number" id="requested" placeholder="enter the years">
+
+    <br><br>
+    <button id="checkBtn" onclick="check()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function check() {
+
+            let requested = Number(document.getElementById("requested").value);
+            let status;
+
+            if (requested <= 16) {
+                status = "you are not aloud to take the id";
+            }
+            else {
+                status = "you are aloud to take an id";
+            }
+
+            document.getElementById("result").innerHTML = status;
+        }
+
+        document.getElementById("checkBtn")
+        .addEventListener("click", checkStock);
+
+    </script>
+
+</body>
+</html>

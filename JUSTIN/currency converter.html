@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Currency Converter</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>USD Currency Converter</h2>
+
+    <label>Amount in USD:</label>
+    <input type="number" id="usd" placeholder="Enter USD amount">
+
+    <br><br>
+
+    <label>Exchange Rate:</label>
+    <input type="number" id="rate" placeholder="Enter exchange rate">
+
+    <br><br>
+
+    <button id="convertBtn">Convert Currency</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function convertCurrency() {
+
+            let usd = Number(document.getElementById("usd").value);
+
+            let rate = Number(document.getElementById("rate").value);
+
+            let convertedAmount = usd * rate;
+
+            document.getElementById("result").innerHTML =
+                "Converted Amount: " + convertedAmount.toFixed(2) + " RWF";
+        }
+
+        document.getElementById("convertBtn")
+        .addEventListener("click", convertCurrency);
+
+    </script>
+
+</body>
+</html>

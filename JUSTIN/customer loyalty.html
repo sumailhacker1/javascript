@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loyalty Points Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Loyalty Points Calculator</h2>
+
+    <label>Amount Spent ($):</label>
+    <input type="number" id="amount" placeholder="Enter amount spent">
+
+    <br><br>
+
+    <button id="calculateBtn">Calculate Points</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function calculatePoints() {
+            let amount = Number(document.getElementById("amount").value);
+            let points = Math.floor(amount / 5);
+            document.getElementById("result").innerHTML =
+                "Total Points Earned: " + points;
+        }
+        document.getElementById("calculateBtn")
+        .addEventListener("click", calculatePoints);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ 
+</style>
+<body>
+    <h1>factorio calculator calculator</h1>
+    
+<div class="box">
+<label>factor: </label><br>
+<input type="number" id="p"> <br>
+<button onclick="myfunction()">calculate</button>
+
+<p id="demo"></p>
+    </div>
+</body>
+
+<script>
+    function myfunction(){
+         let p = document.getElementById('p').value;
+
+         let factorio = p * (p -1) * (p - 2) * (p - 3) * (p - 4);
+         document.getElementById("demo").innerHTML = "the factorio is: " +factorio;
+    }
+</script>
+</html>

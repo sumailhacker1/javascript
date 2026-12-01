@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ 
+</style>
+<body>
+    <h1>factorio calculator calculator</h1>
+    
+<div class="box">
+<label>enter the points: </label><br><br>
+<input type="number" id="p"> <br><br>
+<label for="">enter the wins: </label><br><br>
+<input type="text" id="w"><br><br>
+<button onclick="myfunction()">calculate</button><br><br>
+
+<p id="demo"></p>
+    </div>
+</body>
+
+<script>
+    function myfunction(){
+         let p = document.getElementById('p').value;
+         let w = document.getElementById("w").value;
+         let levels;
+         if (w >=15 && p >= 60){
+            levels ="next level";
+         }
+         else {
+            levels = "discontinued";
+         }
+         document.getElementById("demo").innerHTML = levels;
+    }
+</script>
+</html>

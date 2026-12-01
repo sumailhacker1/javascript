@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tax Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Item Tax Calculator</h2>
+
+    <label>Base Price:</label>
+    <input type="number" id="price" placeholder="Enter base price">
+    <br><br>
+
+    <label>Tax Rate (%):</label>
+    <input type="number" id="tax" placeholder="Enter tax percentage">
+    <br><br>
+
+    <button id="calculateBtn">Calculate Price</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function calculatePrice() {
+            let price = Number(document.getElementById("price").value);
+            let taxrate = Number(document.getElementById("tax").value);
+            let taxamount = price * taxrate / 100;
+            let finalprice = price + taxamount;
+            document.getElementById("result").innerHTML =
+            "Final Price: " + finalprice.toFixed(2);
+            }
+            document.getElementById("calculateBtn")
+            .addEventListener("click", calculatePrice);
+
+    </script>
+
+</body>
+</html>

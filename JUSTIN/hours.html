@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Pay Calculator</title>
+</head>
+<body>
+
+    <h2>Employee Pay Calculator</h2>
+
+    <label>Hours Worked:</label>
+    <input type="number" id="hours" placeholder="Enter hours">
+    <br><br>
+
+    <label>Hourly Rate:</label>
+    <input type="number" id="rate" placeholder="Enter hourly rate">
+    <br><br>
+
+    <button onclick="calculatePay()">Calculate Pay</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculatePay() {
+
+            let hours = Number(document.getElementById("hours").value);
+            let rate = Number(document.getElementById("rate").value);
+            let salary;
+
+            if (hours <= 40) {
+                salary = hours * rate;
+            }
+            else {
+                let regularPay = 40 * rate;
+                let overtimeHours = hours - 40;
+                let overtimePay = overtimeHours * rate * 1.5;
+                salary = regularPay + overtimePay;
+            }
+
+            document.getElementById("result").innerHTML =
+                "Total Pay: " + salary;
+        }
+    </script>
+
+</body>
+</html>
